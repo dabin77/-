@@ -58,7 +58,7 @@ export function HeroSection() {
           <span>{portfolio.identity.status}</span>
         </Reveal>
         <Reveal delay={0.42} distance={20}>
-          <CircleLink href="#projects" label="프로젝트 보기" />
+          <CircleLink href="#experience" label="이력서 보기" />
         </Reveal>
       </div>
     </header>

@@ -17,13 +17,18 @@ export type Project = {
   mediaLayout?: 'landscape'
   images: Array<{ src: string; alt: string }>
 }
-export type Experience = { number: string; title: string; description: string }
+export type Experience = {
+  title: string
+  context: string
+  highlights: string[]
+  link?: { href: string; label: string }
+}
 
 export const navItems: NavItem[] = [
+  { label: '이력서', href: '#experience' },
   { label: '소개', href: '#about' },
   { label: '제작 역량', href: '#profile' },
   { label: '프로젝트', href: '#projects' },
-  { label: '실무 경험', href: '#experience' },
 ]
 
 export const strengths: Strength[] = [
@@ -130,8 +135,75 @@ export const projects: Project[] = [
 
 export const experiences: Experience[] = [
   {
-    number: '01', title: '식당 마케팅',
-    description: '가족이 창업한 식당의 마케팅을 담당했습니다. 고객의 연령대를 고려해 메뉴를 기획하고, 실제 매장에서 사용할 배너의 기획부터 제작과 출력까지 직접 진행했습니다. 홍보 전단지도 직접 만들며 고객에게 정보를 전달하는 시각물을 제작했습니다.',
+    title: '인스타그램 성경극장 기획 및 운영',
+    context: '개인 채널 / 2026년 10월 14일 첫 게시',
+    highlights: [
+      '팔로워 0명에서 7,655명까지 성장',
+      '최근 30일 조회수 120만 4천 회 (2026년 11월 29일 기준)',
+      '한국어 숏폼 주제 선정, 대본 작성, 음성 제작, 편집 및 게시 전담',
+      '게시물 68개의 조회, 공유, 팔로우 데이터를 비교해 후속 주제와 성과 지표 정리',
+      '시행착오를 GitHub 문서로 기록하고 대본과 프롬프트를 개선해 반복 제작 과정 자동화',
+    ],
+    link: { href: 'https://www.instagram.com/dabin.0810/', label: '성경극장 채널 보기' },
+  },
+  {
+    title: '제8회 한국어교육 크리에이터 공모전 대상',
+    context: '경희사이버대학교 한국어문화학부 / 2026년 11월',
+    highlights: [
+      '대상 수상작 받침은 어디로 갔을까? (영상 5편 출품)',
+      '글자는 그대로 두고 소리 그림자만 움직여 받침의 연음을 보여 주는 한국어 교육 영상 기획',
+      '대본, Three.js 기반 3D 애니메이션, 한영 자막 및 음향 제작',
+    ],
+  },
+  {
+    title: '한중 청년 AI 숏폼 영상 공모전 우수상 2편',
+    context: '주한중국대사관 및 아주미디어그룹 / 2026년 11월',
+    highlights: [
+      '800여 편이 출품된 공모전에서 서복의 임무와 월세 외에로 우수상 수상',
+      '서복의 임무: 기획부터 AI 영상 제작까지 개인 작업',
+      '월세 외에: 2인 협업에서 아이디어, 기획, 대본 및 AI 영상 제작 담당, 팀원은 편집 담당',
+    ],
+  },
+  {
+    title: '송도 중식당 실크로드 온라인 마케팅',
+    context: '가족 운영 매장 / 2025년 11월 본인 명의 사업자 등록',
+    highlights: [
+      '네이버 플레이스, 배달 플랫폼, SNS 운영 및 외부 협력사 소통',
+      '전체 메뉴의 배달용 음식 이미지를 생성형 AI로 제작',
+      '분기별 홍보 포스터 제작 및 매장 배너 약 10종 디자인',
+    ],
+  },
+  {
+    title: '한국 웹소설 중국어 현지화',
+    context: '하이브마인드 / 오로라 번역 서포터즈 1기 / 진행 중',
+    highlights: [
+      '한국어 원문 10만 자 이상 분량의 웹소설 1편 중국어 현지화',
+      'AI 초벌 번역 비교 및 검수, 중국 웹소설 독자에 맞춘 인물별 말투와 호칭 정리',
+      '주요 수정 사항과 표현 선택 근거를 한국어로 기록',
+    ],
+  },
+  {
+    title: 'BALLON DE PARIS 중국 시장 전략',
+    context: '성균관대학교 수업 프로젝트 / 2025년',
+    highlights: [
+      '샤오홍슈에서 스피커 경쟁 제품 관련 사례 약 50건 조사',
+      '모임 공간을 꾸미는 프리미엄 스피커로 제품 포지셔닝 제안',
+      '쇼룸과 인플루언서 콘텐츠를 연계한 샤오홍슈 홍보 전략 기획',
+    ],
+  },
+  {
+    title: '스타필드 수원 팝업 클러스터 기획',
+    context: '성균관대학교 캡스톤 팀 프로젝트 / 2026년',
+    highlights: [
+      '팀 조사에서 입점 점주 10명과 지인 20명 인터뷰',
+      '이동 동선에 있는 체험에는 참여 의향이 높고 대기와 우회 동선은 참여를 낮춘다는 점 파악',
+      '팝업 방문 후 QR 코드로 관련 상품과 기존 매장을 추천하는 방식 제안',
+    ],
+  },
+  {
+    title: '글로벌 AI 문화유산 환수 홍보대사 1기',
+    context: '사이버외교사절단 반크 / 2026년 11월부터',
+    highlights: ['홍보대사 1기 선발 및 활동 중'],
   },
 ]
 

@@ -11,10 +11,10 @@ function App() {
       <a className="skip-link" href="#main-content">본문으로 바로가기</a>
       <HeroSection />
       <main id="main-content">
+        <ExperienceSection />
         <AboutSection />
         <ProfileSection />
         <ProjectsSection />
-        <ExperienceSection />
       </main>
       <ContactSection />
     </>

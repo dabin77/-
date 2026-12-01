@@ -818,22 +818,22 @@ img {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 2rem;
-  padding-bottom: clamp(3rem, 6vw, 6rem);
   flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: clamp(2rem, 4vw, 4rem);
 }
 
 .experience .section-title {
-  font-size: clamp(3.2rem, 10vw, 9.5rem);
+  font-size: clamp(3rem, 6vw, 5.5rem);
 }
 
-.experience__heading p {
+.experience__profile {
   margin: 0;
-  max-width: 31rem;
+  padding: 0;
+  list-style: none;
   color: var(--color-muted-dark);
-  font-size: clamp(0.95rem, 1.3vw, 1.14rem);
+  font-size: 1rem;
   line-height: 1.65;
-  text-align: right;
   word-break: keep-all;
 }
 
@@ -843,31 +843,47 @@ img {
 
 .experience-row {
   display: grid;
-  grid-template-columns: clamp(4.2rem, 8vw, 8.5rem) minmax(10rem, 0.7fr) minmax(14rem, 1.2fr);
-  min-height: clamp(8.5rem, 12vw, 12rem);
-  align-items: center;
-  gap: 1.5rem;
+  grid-template-columns: minmax(12rem, 0.85fr) minmax(0, 1.5fr);
+  align-items: start;
+  gap: 1.5rem clamp(1.75rem, 4vw, 4.5rem);
+  padding: clamp(1.65rem, 3vw, 2.75rem) 0;
   border-bottom: 1px solid var(--color-line-dark);
-}
-
-.experience-row__number {
-  font-family: var(--font-display);
-  font-size: clamp(2.3rem, 4.5vw, 4.8rem);
-  font-weight: 600;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 .experience-row h3 {
   margin: 0;
-  font-size: clamp(1.4rem, 2.5vw, 2.5rem);
-  line-height: 1.1;
+  font-size: clamp(1.25rem, 2vw, 1.85rem);
+  line-height: 1.35;
 }
 
-.experience-row p {
-  margin: 0;
+.experience-row__context {
+  margin: 0.45rem 0 0;
   color: var(--color-muted-dark);
-  font-size: clamp(0.9rem, 1.3vw, 1.1rem);
-  line-height: 1.55;
-  word-break: keep-all;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.experience-row__highlights {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+  font-size: clamp(1rem, 1.25vw, 1.14rem);
+  line-height: 1.65;
+}
+
+.experience-row__highlights li + li {
+  margin-top: 0.42rem;
+}
+
+.experience-row__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 0.55rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 /* Contact */
@@ -1149,18 +1165,9 @@ img {
     flex-direction: column;
   }
 
-  .experience__heading p {
-    text-align: left;
-  }
-
   .experience-row {
-    grid-template-columns: 3.5rem 1fr;
-    gap: 0.75rem;
-    padding: 1.7rem 0;
-  }
-
-  .experience-row p {
-    grid-column: 2;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.85rem;
   }
 
   .contact {
